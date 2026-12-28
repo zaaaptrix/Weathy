@@ -4,11 +4,6 @@
 
 ### *Weather that thinks ahead — not just forecasts numbers.*
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-weathy--psi.vercel.app-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://weathy-psi.vercel.app)
-[![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-
 **[Try it live →](https://weathy-psi.vercel.app)**
 
 *A smart weather dashboard with live location, AI-powered advice, cinematic backgrounds, and global city search — built with Next.js.*
